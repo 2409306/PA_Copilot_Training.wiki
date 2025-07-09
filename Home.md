@@ -1,6 +1,6 @@
 ## 個人ワーク１　Excelの関数を読み解く
 
-1. コパイロットにアクセスしてください　[https://copilot.microsoft.com/chats/](https://copilot.microsoft.com/chats/149T5jXBQtT24FNhyuKSi)
+1. コパイロットにアクセスしてください　[https://copilot.microsoft.com/chats/](https://copilot.microsoft.com/chats/)
 2. 以下のプロンプトをコピーして、貼り付けてください
 
 ```
